@@ -1,0 +1,40 @@
+* {
+  font-family: "JetBrainsMono Nerd Font", "Iosevka Nerd Font", monospace;
+  font-size: 12px;
+}
+
+window#waybar {
+  background: rgba(12, 14, 20, 0.55);
+  color: #e6e6f0;
+  border: 1px solid rgba(255, 42, 109, 0.35);
+  border-radius: 12px;
+}
+
+#workspaces button {
+  padding: 4px 8px;
+  margin: 4px 4px;
+  border-radius: 10px;
+  color: #9aa0b4;
+  background: transparent;
+}
+
+#workspaces button.active {
+  background: rgba(255, 42, 109, 0.20);
+  color: #ffffff;
+  border: 1px solid rgba(255, 42, 109, 0.45);
+}
+
+#clock, #cpu, #memory, #temperature, #pulseaudio, #network, #battery, #tray {
+  padding: 4px 10px;
+  margin: 4px 0;
+  border-radius: 10px;
+  background: rgba(14, 16, 24, 0.35);
+}
+
+#pulseaudio.muted {
+  color: #ff6b6b;
+}
+
+#battery.critical {
+  color: #ff4d6d;
+}
