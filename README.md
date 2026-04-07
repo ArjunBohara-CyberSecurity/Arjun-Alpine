@@ -35,7 +35,7 @@ Arjun's Alpine Is A **Clean, Lightweight, And Visually Striking Hyprland Configu
 ## ⚙️ Installation
 
 ```bash
-cd my-dots
+cd Arjun-Alpine
 chmod +x install.sh
 ./install.sh
 ```
