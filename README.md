@@ -14,6 +14,8 @@
 
 # 🏔️ Arjun's Alpine — Hyprland Glass Anime Dotfiles
 
+> DO AT YOUR OWN RISK
+
 > **Minimal Hyprland Setup With Glass Blur, Dark Anime Aesthetics, And Neon Accents**
 
 Arjun's Alpine Is A **Clean, Lightweight, And Visually Striking Hyprland Configuration** Designed For Users Who Want A Modern Linux Desktop With Smooth Animations And A Cyber-Anime Vibe.
